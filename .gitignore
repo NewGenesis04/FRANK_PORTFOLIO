@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+assets-src
+.taste-skill
+.impeccable
+tsconfig.tsbuildinfo
+__pycache__
+*.pyc

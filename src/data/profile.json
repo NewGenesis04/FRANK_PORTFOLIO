@@ -1,0 +1,317 @@
+{
+  "identity": {
+    "fullName": "Frank-Felix Felix",
+    "shortName": "Frank-Felix",
+    "casualName": "Frank",
+    "handle": "@FrankFelixAI",
+    "domain": "frankfelix.cv",
+    "url": "https://frankfelix.cv",
+    "role": "Senior AI Engineer & Cloud Solutions Architect",
+    "tagline": "Creative Stuck in AI Engineer's Clothing",
+    "pillars": ["Engineering", "Design", "Speaking", "Writing"],
+    "location": "Lagos, Nigeria",
+    "timezone": "Africa/Lagos",
+    "email": "frankfelixai@gmail.com",
+    "education": {
+      "degree": "B.Sc. Computer Science — First Class Honours",
+      "institution": "University of Benin (UNIBEN)"
+    },
+    "links": {
+      "x": "https://x.com/FrankFelixAI",
+      "linkedin": "https://ng.linkedin.com/in/frankfelixai",
+      "github": "https://github.com/FelixFrankFelix",
+      "medium": "https://medium.com/@frankfelixai",
+      "hashnode": "https://franklycypher.hashnode.dev",
+      "sessionize": "https://sessionize.com/frank-felix-felix",
+      "malt": "https://buymeamalt.com/@thefrankfelix"
+    }
+  },
+  "experience": [
+    {
+      "id": "bfree",
+      "company": "BFREE",
+      "url": "https://www.bfree.africa",
+      "role": "Senior AI Engineer",
+      "period": "Aug 2026 — Present",
+      "location": "Lagos, Nigeria",
+      "summary": "Scaling production AI systems in live credit-management and fintech environments. Represented BFREE on stage at AWS Community Day West Africa 2026.",
+      "highlights": [
+        "Architecting resilient production AI services operating in regulated financial workflows.",
+        "Advancing enterprise agentic AI patterns across credit and customer operations."
+      ],
+      "tags": ["Production AI", "Fintech", "AWS", "Agentic Systems"]
+    },
+    {
+      "id": "rubies",
+      "company": "Rubies",
+      "url": "https://www.rubies.ng",
+      "role": "Agentic AI Engineer",
+      "period": "Nov 2024 — Jul 2026",
+      "location": "Lagos, Nigeria",
+      "summary": "Led R&D of a multi-agent, multilingual conversational AI system for digital banking—handling secure transactions, intelligent inquiries, and complex complaint resolution through a unified chat interface.",
+      "highlights": [
+        "Architected a low-latency RAG framework on AWS Bedrock and specialized LLMs achieving >99% response accuracy across multi-turn financial conversations.",
+        "Designed autonomous agentic workflows with query routing, context management, and secure core-banking API integrations."
+      ],
+      "tags": ["AWS Bedrock", "Multi-Agent", "RAG (>99% Acc)", "Core Banking APIs"],
+      "featuredInteractive": true
+    },
+    {
+      "id": "qucoon",
+      "company": "Qucoon",
+      "url": "https://www.qucoon.com",
+      "role": "Lead AI Consultant · AI Engineer · Data & AI Solutions Architect",
+      "period": "Jan 2024 — Jul 2026",
+      "location": "Lagos, Nigeria",
+      "summary": "Progressed across four overlapping tracks—from Machine Learning Engineer to Solutions Architect and Lead AI Consultant—delivering cloud-native AI systems for enterprise, government, and startup clients.",
+      "highlights": [
+        "Architected production AWS AI platforms across SageMaker, Bedrock, Lambda, Step Functions, API Gateway, and S3.",
+        "Led stakeholder architecture sessions, authoring SOWs and Architecture Decision Records (ADRs) tied to measurable outcomes.",
+        "Transformed research prototypes into scalable Generative & Agentic AI products with full observability."
+      ],
+      "tags": ["AWS Architecture", "SageMaker", "Step Functions", "ADRs & Strategy"]
+    },
+    {
+      "id": "univaciti",
+      "company": "Univaciti",
+      "url": "https://www.univaciti.com",
+      "role": "Lead Faculty — AI & ML Specialization",
+      "period": "Feb 2025 — Mar 2026",
+      "location": "TeSA Accelerator · Lagos",
+      "summary": "Led the AI Specialization under Qucoon's Technology Skills Accelerator (TeSA), designing a production-first curriculum across Data Science, ML, Generative AI, and Cloud AI on AWS and Azure.",
+      "highlights": [
+        "Mentored cohorts through end-to-end capstones—from problem framing and modeling to cloud deployment and technical presentation.",
+        "Built evaluation frameworks assessing technical depth, system design rigor, and engineering communication."
+      ],
+      "tags": ["Curriculum Design", "Mentorship", "AWS & Azure AI", "Engineering Rigor"]
+    },
+    {
+      "id": "dsn",
+      "company": "Data Scientists Network (DSN)",
+      "url": "https://datasciencenigeria.org",
+      "role": "AI Community Manager & Deputy Team Lead (AI+ UNIBEN)",
+      "period": "May 2022 — Present",
+      "location": "Nigeria",
+      "summary": "Helped grow campus and national AI communities across Nigeria—mentoring emerging ML practitioners and organizing technical programs.",
+      "highlights": [
+        "Winner of the DSN Prize — Best Project Showcase on Machine Learning with Azure/Python (2023).",
+        "Managed community programming and co-led campus AI initiatives at UNIBEN."
+      ],
+      "tags": ["Community Leadership", "DSN Prize Winner", "Mentorship"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "neuroscan",
+      "title": "NeuroScanAI",
+      "year": "2023",
+      "oneLiner": "4-class brain MRI tumor classifier with VGG16 transfer learning (~98% accuracy) and Streamlit diagnostics.",
+      "stack": ["TensorFlow", "VGG16", "OpenCV", "Streamlit"],
+      "url": "https://github.com/FelixFrankFelix/NeuroScanAI",
+      "metric": "~98% Accuracy · 4 MRI Classes",
+      "visualKind": "neuroscan"
+    },
+    {
+      "id": "dfa23-fraud",
+      "title": "DFA23 Fraud Detection",
+      "year": "2023",
+      "oneLiner": "Time-series & lag feature engineering pipeline with CatBoost — 2nd Runner-Up at DataFestAfrica Datathon.",
+      "stack": ["CatBoost", "Time-Series FE", "Python", "Scikit-Learn"],
+      "url": "https://github.com/FelixFrankFelix/Fraud-Detection-Model--DFA23-Datathon",
+      "metric": "2nd Runner-Up · DFA Datathon",
+      "visualKind": "fraud"
+    },
+    {
+      "id": "mavunox",
+      "title": "MavunoX",
+      "year": "2023",
+      "oneLiner": "Machine learning crop yield forecasting module built for sustainable agricultural planning.",
+      "stack": ["Python", "ML Regression", "AgriTech"],
+      "url": "https://github.com/FelixFrankFelix",
+      "metric": "Yield Forecast · Sustainable Ag",
+      "visualKind": "mavunox"
+    },
+    {
+      "id": "wazobia",
+      "title": "Wazobia House Price",
+      "year": "2023",
+      "oneLiner": "Nigerian real estate pricing regression model engineered for local housing market distributions.",
+      "stack": ["Python", "Gradient Boosting", "EDA"],
+      "url": "https://github.com/FelixFrankFelix",
+      "metric": "Lagos & NG Market Modeling",
+      "visualKind": "wazobia"
+    }
+  ],
+  "certifications": {
+    "aws": [
+      {
+        "name": "AWS Certified Solutions Architect – Professional",
+        "tier": "Professional",
+        "note": "Jul 2024",
+        "url": "https://www.credly.com/badges/2a35d27d-e847-4f6c-a0b9-f82519515be6"
+      },
+      {
+        "name": "AWS Certified Machine Learning – Specialty",
+        "tier": "Specialty",
+        "url": "https://www.credly.com/badges/16303e58-31d7-46b5-8d99-4fe324fbb4a7/public_url"
+      },
+      {
+        "name": "AWS Certified Advanced Networking – Specialty",
+        "tier": "Specialty",
+        "url": "https://www.credly.com/badges/3312abf4-c5b3-488b-b507-acdaef803127/public_url"
+      },
+      {
+        "name": "AWS Certified Solutions Architect – Associate",
+        "tier": "Associate",
+        "url": "https://www.credly.com/badges/9da234b9-485c-451d-a8a4-b37d54bb09e4/public_url"
+      },
+      {
+        "name": "AWS Certified AI Practitioner",
+        "tier": "Foundational",
+        "url": "https://www.credly.com/badges/c291200e-4416-4775-9185-c34ae1d80e85/public_url"
+      }
+    ],
+    "azure": [
+      { "name": "Azure AI Engineer Associate", "tier": "Associate", "url": "" },
+      { "name": "Azure Data Scientist Associate", "tier": "Associate", "url": "" },
+      {
+        "name": "Azure Developer Associate",
+        "tier": "Associate",
+        "url": "https://learn.microsoft.com/api/credentials/share/en-us/FrankFelixAI/25997AA278EDEB69?sharingId=studentamb_274181"
+      },
+      {
+        "name": "Fabric Analytics Engineer Associate",
+        "tier": "Associate",
+        "url": "https://learn.microsoft.com/api/credentials/share/en-us/FrankFelixAI/30F7A61425B2613F?sharingId=44FE7BA01528B020"
+      }
+    ],
+    "gcp": [
+      {
+        "name": "Google Cloud Generative AI Leader",
+        "tier": "Google Cloud",
+        "url": "https://www.credly.com/badges/e6207a66-26eb-46bc-ad7c-cf297d145230/public_url"
+      }
+    ],
+    "honors": [
+      "AWS Community Builder (Machine Learning)",
+      "4x Hackathon Winner (7 Honors & Awards)",
+      "2nd Runner-Up — DataFestAfrica Datathon 2023",
+      "Winner — DSN Best ML Project Showcase (Azure/Python, 2023)",
+      "Microsoft Learn Student Ambassador (2023–2024)"
+    ]
+  },
+  "speakingAndWriting": {
+    "talks": [
+      {
+        "title": "Anatomy of an Agent: Exposing the Skeleton of Agentic AI Systems",
+        "event": "AWS Community Day West Africa",
+        "date": "Oct 2026",
+        "detail": "Hands-on technical workshop dissecting Tools, Memory, Knowledge, and Model Context Protocol (MCP) on AWS.",
+        "url": "https://sessionize.com/frank-felix-felix"
+      },
+      {
+        "title": "From Students to Leaders: Leveraging Campus Communities for Growth in Data Science",
+        "event": "DataFestAfrica · Lagos",
+        "date": "Oct 2023",
+        "detail": "Co-presented session on building resilient campus-to-industry AI pipelines.",
+        "url": "https://sessionize.com/frank-felix-felix"
+      },
+      {
+        "title": "Data Science and AI in Africa: The Impact of Communities",
+        "event": "Global AI Student Conference",
+        "date": "Dec 2022",
+        "detail": "Keynote talk on community-driven AI growth across Africa.",
+        "url": "https://globalai.community/videos/global-ai-student-conference-2022/data-science-and-ai-in-africa-the-impact-of-communities"
+      }
+    ],
+    "writing": [
+      {
+        "title": "Designing a Serverless Gen AI Quiz Application with AWS",
+        "publication": "Medium · 3-Part Series",
+        "date": "Apr 2025",
+        "detail": "Architecture, AWS Bedrock integration, and serverless AWS Lambda deployment.",
+        "url": "https://medium.com/@frankfelixai/designing-a-serverless-gen-ai-quiz-application-with-aws-75134b3323da"
+      },
+      {
+        "title": "Storytelling AI — I'm 5, What are AI Agents?",
+        "publication": "LinkedIn Article",
+        "date": "Apr 2025",
+        "detail": "Clear mental model for agentic AI systems, inspired by African startups at GITEX Global.",
+        "url": "https://ng.linkedin.com/in/frankfelixai"
+      },
+      {
+        "title": "Go against the Norm: Felix Frank-Felix",
+        "publication": "YouTube · Learn With Me Series",
+        "date": "Interview",
+        "detail": "Conversation on his path from UNIBEN into ML engineering and cloud architecture.",
+        "url": "https://youtu.be/s1sa011SWJQ?si=snW7GCOeQpiLXRlf"
+      },
+      {
+        "title": "Beyond ML Yet Within",
+        "publication": "Hashnode Publication",
+        "date": "Archive",
+        "detail": "Technical essays on analytics, machine learning, and engineering craft.",
+        "url": "https://franklycypher.hashnode.dev"
+      }
+    ]
+  },
+  "fieldNotes": [
+    {
+      "src": "/images/field-gitex.jpg",
+      "caption": "GITEX Global",
+      "place": "Dubai · 2024"
+    },
+    {
+      "src": "/images/field-cafeone-agents.jpg",
+      "caption": "AI Agents 101 · Bedrock",
+      "place": "Café One · Lagos"
+    },
+    {
+      "src": "/images/field-kigali.jpg",
+      "caption": "Deep Learning Indaba",
+      "place": "Kigali, Rwanda · 2025"
+    },
+    {
+      "src": "/images/field-huawei.jpg",
+      "caption": "Huawei Connect",
+      "place": "Shanghai"
+    },
+    {
+      "src": "/images/field-aws-panel.jpg",
+      "caption": "Cloud & AI Panel",
+      "place": "Lagos · AWS"
+    },
+    {
+      "src": "/images/field-moonshot.jpg",
+      "caption": "Moonshot",
+      "place": "Lagos"
+    },
+    {
+      "src": "/images/field-indaba.jpg",
+      "caption": "Deep Learning Indaba",
+      "place": "Lagos, Nigeria · 2026"
+    },
+    {
+      "src": "/images/field-shanghai-roastery.jpg",
+      "caption": "Starbucks Reserve",
+      "place": "Shanghai"
+    },
+    {
+      "src": "/images/field-aws-kit.jpg",
+      "caption": "AWS Community Builder",
+      "place": "Machine Learning"
+    },
+    {
+      "src": "/images/field-devfest.jpg",
+      "caption": "DevFest Lagos",
+      "place": "Lagos, NG"
+    }
+  ],
+  "quotes": [
+    "Two seconds ago I was in a Jupyter notebook running df.describe(). Now where did all this Docker, server-side engineering, SQL, CI/CD, LLMs, and EC2 come from?",
+    "My name is Frank-Felix. I will build Africa's most potent AI solutions/systems. REMEMBER ME!!!",
+    "Even true engineers are scared of demo day! You and I know what we're building.",
+    "Intellectual muscle flex? I'm in jor!😂 First Class in Uni✅ First Class in Tech✅ Which one are you looking for?😏",
+    "I'll be clapping for others until it's my turn."
+  ]
+}

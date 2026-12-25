@@ -1,0 +1,20 @@
+# Frank-Felix Felix
+
+> Senior AI Engineer & Cloud Solutions Architect based in Lagos, Nigeria. "Creative Stuck in AI Engineer's Clothing" — Engineering · Design · Speaking · Writing.
+
+Also known as Frank / Frank-Felix (@FrankFelixAI).
+
+## Core Profile
+- **Current Role:** Senior AI Engineer at BFREE (Aug 2026 — Present)
+- **Credentials:** 10x Cloud Certified (5x AWS incl. Solutions Architect Professional & Advanced Networking Specialty, 4x Microsoft Azure, 1x Google Cloud Generative AI Leader), AWS Community Builder (ML), 4x Hackathon Winner
+- **Education:** B.Sc. Computer Science — First Class Honours, University of Benin (UNIBEN)
+- **Contact:** frankfelixai@gmail.com
+
+## Key Links
+- [Full Machine-Readable CV](https://frankfelix.cv/llms-full.txt): Complete experience, architecture highlights, certifications, talks, writing, and projects.
+- [X / Twitter](https://x.com/FrankFelixAI): Field notes, community updates, and AI engineering takes (@FrankFelixAI).
+- [LinkedIn](https://ng.linkedin.com/in/frankfelixai): Professional profile and articles.
+- [GitHub](https://github.com/FelixFrankFelix): Open-source ML and data engineering repositories.
+- [Medium](https://medium.com/@frankfelixai): Serverless Gen AI on AWS technical series.
+- [Sessionize](https://sessionize.com/frank-felix-felix): Conference speaking profile & workshops.
+- [Hashnode](https://franklycypher.hashnode.dev): "Beyond ML Yet Within" blog.

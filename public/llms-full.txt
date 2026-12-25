@@ -1,0 +1,82 @@
+# Frank-Felix Felix (@FrankFelixAI)
+
+> Senior AI Engineer & Cloud Solutions Architect — "Creative Stuck in AI Engineer's Clothing"
+
+- **Canonical URL:** https://frankfelix.cv
+- **Alternate Names:** Frank, Frank-Felix, Felix Frank-Felix
+- **Location:** Lagos, Nigeria (Africa/Lagos)
+- **Email:** frankfelixai@gmail.com
+- **Education:** B.Sc. Computer Science — First Class Honours, University of Benin (UNIBEN)
+- **X (Twitter):** https://x.com/FrankFelixAI
+- **LinkedIn:** https://ng.linkedin.com/in/frankfelixai
+- **GitHub:** https://github.com/FelixFrankFelix
+- **Medium:** https://medium.com/@frankfelixai
+- **Sessionize:** https://sessionize.com/frank-felix-felix
+- **Hashnode:** https://franklycypher.hashnode.dev
+- **Support:** https://buymeamalt.com/@thefrankfelix
+
+## Work Experience
+### Senior AI Engineer — BFREE (Aug 2026 — Present | Lagos, Nigeria)
+Scaling production AI systems in live credit-management and fintech environments. Represented BFREE on stage at AWS Community Day West Africa 2026.
+- Architecting resilient production AI services operating in regulated financial workflows.
+- Advancing enterprise agentic AI patterns across credit and customer operations.
+
+### Agentic AI Engineer — Rubies (Nov 2024 — Jul 2026 | Lagos, Nigeria)
+Led R&D of a multi-agent, multilingual conversational AI system for digital banking—handling secure transactions, intelligent inquiries, and complex complaint resolution through a unified chat interface.
+- Architected a low-latency RAG framework on AWS Bedrock and specialized LLMs achieving >99% response accuracy across multi-turn financial conversations.
+- Designed autonomous agentic workflows with query routing, context management, and secure core-banking API integrations.
+
+### Lead AI Consultant · AI Engineer · Data & AI Solutions Architect — Qucoon (Jan 2024 — Jul 2026 | Lagos, Nigeria)
+Progressed across four overlapping tracks—from Machine Learning Engineer to Solutions Architect and Lead AI Consultant—delivering cloud-native AI systems for enterprise, government, and startup clients.
+- Architected production AWS AI platforms across SageMaker, Bedrock, Lambda, Step Functions, API Gateway, and S3.
+- Led stakeholder architecture sessions, authoring SOWs and Architecture Decision Records (ADRs) tied to measurable outcomes.
+- Transformed research prototypes into scalable Generative & Agentic AI products with full observability.
+
+### Lead Faculty — AI & ML Specialization — Univaciti (Feb 2025 — Mar 2026 | TeSA Accelerator · Lagos)
+Led the AI Specialization under Qucoon's Technology Skills Accelerator (TeSA), designing a production-first curriculum across Data Science, ML, Generative AI, and Cloud AI on AWS and Azure.
+- Mentored cohorts through end-to-end capstones—from problem framing and modeling to cloud deployment and technical presentation.
+- Built evaluation frameworks assessing technical depth, system design rigor, and engineering communication.
+
+### AI Community Manager & Deputy Team Lead (AI+ UNIBEN) — Data Scientists Network (DSN) (May 2022 — Present | Nigeria)
+Helped grow campus and national AI communities across Nigeria—mentoring emerging ML practitioners and organizing technical programs.
+- Winner of the DSN Prize — Best Project Showcase on Machine Learning with Azure/Python (2023).
+- Managed community programming and co-led campus AI initiatives at UNIBEN.
+
+## Certifications (10x Cloud Certified)
+### Amazon Web Services (5)
+- AWS Certified Solutions Architect – Professional [Professional] (Jul 2024) — https://www.credly.com/badges/2a35d27d-e847-4f6c-a0b9-f82519515be6
+- AWS Certified Machine Learning – Specialty [Specialty] — https://www.credly.com/badges/16303e58-31d7-46b5-8d99-4fe324fbb4a7/public_url
+- AWS Certified Advanced Networking – Specialty [Specialty] — https://www.credly.com/badges/3312abf4-c5b3-488b-b507-acdaef803127/public_url
+- AWS Certified Solutions Architect – Associate [Associate] — https://www.credly.com/badges/9da234b9-485c-451d-a8a4-b37d54bb09e4/public_url
+- AWS Certified AI Practitioner [Foundational] — https://www.credly.com/badges/c291200e-4416-4775-9185-c34ae1d80e85/public_url
+
+### Microsoft Azure (4)
+- Microsoft Certified: Azure AI Engineer Associate
+- Microsoft Certified: Azure Data Scientist Associate
+- Microsoft Certified: Azure Developer Associate — https://learn.microsoft.com/api/credentials/share/en-us/FrankFelixAI/25997AA278EDEB69?sharingId=studentamb_274181
+- Microsoft Certified: Fabric Analytics Engineer Associate — https://learn.microsoft.com/api/credentials/share/en-us/FrankFelixAI/30F7A61425B2613F?sharingId=44FE7BA01528B020
+
+### Google Cloud (1)
+- Google Cloud Generative AI Leader — https://www.credly.com/badges/e6207a66-26eb-46bc-ad7c-cf297d145230/public_url
+
+### Honors, Awards & Community
+- AWS Community Builder (Machine Learning)
+- 4x Hackathon Winner (7 Honors & Awards)
+- 2nd Runner-Up — DataFestAfrica Datathon 2023
+- Winner — DSN Best ML Project Showcase (Azure/Python, 2023)
+- Microsoft Learn Student Ambassador (2023–2024)
+
+## Selected Projects
+- **NeuroScanAI** (2023, ~98% Accuracy · 4 MRI Classes): 4-class brain MRI tumor classifier with VGG16 transfer learning (~98% accuracy) and Streamlit diagnostics. — https://github.com/FelixFrankFelix/NeuroScanAI
+- **DFA23 Fraud Detection** (2023, 2nd Runner-Up · DFA Datathon): Time-series & lag feature engineering pipeline with CatBoost — 2nd Runner-Up at DataFestAfrica Datathon. — https://github.com/FelixFrankFelix/Fraud-Detection-Model--DFA23-Datathon
+- **MavunoX** (2023, Yield Forecast · Sustainable Ag): Machine learning crop yield forecasting module built for sustainable agricultural planning. — https://github.com/FelixFrankFelix
+- **Wazobia House Price** (2023, Lagos & NG Market Modeling): Nigerian real estate pricing regression model engineered for local housing market distributions. — https://github.com/FelixFrankFelix
+
+## Speaking, Workshops, Writing & Media
+- **AWS Community Day West Africa (Oct 2026):** "Anatomy of an Agent: Exposing the Skeleton of Agentic AI Systems" — Hands-on technical workshop dissecting Tools, Memory, Knowledge, and Model Context Protocol (MCP) on AWS. (https://sessionize.com/frank-felix-felix)
+- **DataFestAfrica · Lagos (Oct 2023):** "From Students to Leaders: Leveraging Campus Communities for Growth in Data Science" — Co-presented session on building resilient campus-to-industry AI pipelines. (https://sessionize.com/frank-felix-felix)
+- **Global AI Student Conference (Dec 2022):** "Data Science and AI in Africa: The Impact of Communities" — Keynote talk on community-driven AI growth across Africa. (https://globalai.community/videos/global-ai-student-conference-2022/data-science-and-ai-in-africa-the-impact-of-communities)
+- **Medium · 3-Part Series (Apr 2025):** "Designing a Serverless Gen AI Quiz Application with AWS" — Architecture, AWS Bedrock integration, and serverless AWS Lambda deployment. (https://medium.com/@frankfelixai/designing-a-serverless-gen-ai-quiz-application-with-aws-75134b3323da)
+- **LinkedIn Article (Apr 2025):** "Storytelling AI — I'm 5, What are AI Agents?" — Clear mental model for agentic AI systems, inspired by African startups at GITEX Global. (https://ng.linkedin.com/in/frankfelixai)
+- **YouTube · Learn With Me Series (Interview):** "Go against the Norm: Felix Frank-Felix" — Conversation on his path from UNIBEN into ML engineering and cloud architecture. (https://youtu.be/s1sa011SWJQ?si=snW7GCOeQpiLXRlf)
+- **Hashnode Publication (Archive):** "Beyond ML Yet Within" — Technical essays on analytics, machine learning, and engineering craft. (https://franklycypher.hashnode.dev)
