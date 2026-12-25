@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Cpu,
@@ -139,7 +139,6 @@ export function AgentAnatomyDemo() {
   }, [stage, selected]);
 
   const isAttack = Boolean(selected.guardrailAttack);
-  const wireProgress = stage === 0 ? 0 : stage === 1 ? 0.25 : stage === 2 ? 0.56 : stage === 3 ? 0.85 : 1;
 
   return (
     <div className="mt-5 rounded-2xl border border-ink/12 bg-console p-4 sm:p-6 overflow-hidden">
@@ -209,63 +208,54 @@ export function AgentAnatomyDemo() {
         </div>
       </div>
 
-      {/* Animated Pipeline Wire + 4 Live Nodes */}
-      <div className="relative mt-5">
-        {/* Horizontal connecting wire on sm+ */}
-        <div
-          aria-hidden="true"
-          className="hidden sm:block absolute left-[10%] right-[10%] top-[22px] h-[2px] bg-ink/10 overflow-hidden rounded-full"
-        >
-          <motion.div
-            key={`${selected.id}-${runId}`}
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: wireProgress }}
-            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            style={{ transformOrigin: 'left center' }}
-            className={`h-full w-full ${
-              isAttack
-                ? 'bg-gradient-to-r from-red-500 via-red-400 to-amber-500'
-                : 'bg-gradient-to-r from-amber/60 via-amber to-ink'
-            }`}
-          />
-        </div>
+      {/* 4 Live Nodes with Discrete Edge-to-Edge Connectors */}
+      <div className="mt-5 grid grid-cols-2 gap-2.5 sm:flex sm:items-stretch sm:gap-0">
+        {NODES.map((node, i) => {
+          const Icon = i === 3 && isAttack ? ShieldAlert : node.icon;
+          const reached = stage >= i + 1;
+          const isActive = stage === i + 1;
+          const connectorFilled = stage >= i + 2;
+          const detail =
+            i === 0
+              ? selected.route
+              : i === 1
+                ? selected.tool
+                : i === 2
+                  ? selected.knowledge
+                  : isAttack
+                    ? '0 APIs called · Blocked'
+                    : `${selected.latency} · ${selected.confidence}%`;
 
-        <div className="relative z-10 grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-          {NODES.map((node, i) => {
-            const Icon = i === 3 && isAttack ? ShieldAlert : node.icon;
-            const reached = stage >= i + 1;
-            const isActive = stage === i + 1;
-            const detail =
-              i === 0
-                ? selected.route
-                : i === 1
-                  ? selected.tool
-                  : i === 2
-                    ? selected.knowledge
-                    : isAttack
-                      ? '0 APIs called · Blocked'
-                      : `${selected.latency} · ${selected.confidence}%`;
-
-            return (
+          return (
+            <Fragment key={node.key}>
               <motion.div
-                key={node.key}
                 animate={{
-                  opacity: reached ? 1 : 0.38,
+                  opacity: reached ? 1 : 0.42,
                   y: isActive ? -2 : 0,
-                  scale: isActive ? 1.02 : 1,
                 }}
-                transition={{ duration: 0.25 }}
-                className={`rounded-xl border p-3 transition-colors ${
+                transition={{
+                  duration: 0.25,
+                  delay: isActive && i > 0 ? 0.14 : 0,
+                }}
+                className={`relative overflow-hidden rounded-xl border bg-surface p-3 transition-colors sm:flex-1 sm:min-w-0 ${
                   reached
                     ? isAttack && (i === 0 || i === 3)
-                      ? 'border-red-500/45 bg-red-500/10'
+                      ? 'border-red-500/45'
                       : isActive || i === 3
-                        ? 'border-amber/55 bg-amber/[0.07]'
-                        : 'border-ink/16 bg-surface'
+                        ? 'border-amber/55'
+                        : 'border-ink/16'
                     : 'border-ink/8 bg-surface-soft'
                 }`}
               >
-                <div className="flex items-center gap-2">
+                {reached && (isAttack ? i === 0 || i === 3 : isActive || i === 3) && (
+                  <div
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute inset-0 ${
+                      isAttack ? 'bg-red-500/10' : 'bg-amber/[0.07]'
+                    }`}
+                  />
+                )}
+                <div className="relative z-10 flex items-center gap-2">
                   <span
                     className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border ${
                       reached
@@ -281,13 +271,47 @@ export function AgentAnatomyDemo() {
                     {node.label}
                   </span>
                 </div>
-                <p className="mt-2 font-mono-tech text-[11px] leading-[1.45] text-ink-secondary break-words">
+                <p className="relative z-10 mt-2 font-mono-tech text-[11px] leading-[1.45] text-ink-secondary break-words">
                   {detail}
                 </p>
               </motion.div>
-            );
-          })}
-        </div>
+
+              {i < NODES.length - 1 && (
+                <div
+                  aria-hidden="true"
+                  className="relative z-20 hidden sm:flex items-start pt-[23px] w-4 md:w-5 shrink-0"
+                >
+                  <div className="relative h-[2px] w-full bg-ink/12 overflow-visible">
+                    <motion.div
+                      key={`${selected.id}-${runId}-seg-${i}`}
+                      initial={{ scaleX: 0 }}
+                      animate={{ scaleX: connectorFilled ? 1 : 0 }}
+                      transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                      style={{ transformOrigin: 'left center' }}
+                      className={`h-full w-full ${
+                        isAttack
+                          ? 'bg-gradient-to-r from-red-500/80 to-red-500'
+                          : 'bg-gradient-to-r from-amber/70 to-amber'
+                      }`}
+                    />
+                    <motion.span
+                      key={`${selected.id}-${runId}-dot-${i}`}
+                      initial={{ scale: 0, opacity: 0 }}
+                      animate={{
+                        scale: connectorFilled ? 1 : 0,
+                        opacity: connectorFilled ? 1 : 0,
+                      }}
+                      transition={{ duration: 0.16, delay: connectorFilled ? 0.14 : 0 }}
+                      className={`absolute right-0 top-1/2 -translate-y-1/2 h-[5px] w-[5px] rounded-full ${
+                        isAttack ? 'bg-red-500' : 'bg-amber'
+                      }`}
+                    />
+                  </div>
+                </div>
+              )}
+            </Fragment>
+          );
+        })}
       </div>
 
       {/* Prompt + Live Streaming Output Console */}

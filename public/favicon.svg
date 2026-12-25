@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Obsidian rounded tile -->
+  <rect width="64" height="64" rx="15" fill="#0D0D0F" />
+
+  <!-- Perched Burnt-Amber Studio Headphones -->
+  <g transform="rotate(-7 32 22)">
+    <path
+      d="M15 26 C15 11.5, 49 11.5, 49 26"
+      stroke="#E85D2A"
+      stroke-width="4.4"
+      stroke-linecap="round"
+    />
+    <rect x="11" y="21.5" width="8" height="14" rx="4" fill="#E85D2A" />
+    <rect x="45" y="21.5" width="8" height="14" rx="4" fill="#E85D2A" />
+  </g>
+
+  <!-- Soft Rounded Warm-Ivory "F" -->
+  <path
+    d="M27.5 52 V30.5 H41.5 M27.5 41.5 H38.5"
+    stroke="#F4F0E8"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
