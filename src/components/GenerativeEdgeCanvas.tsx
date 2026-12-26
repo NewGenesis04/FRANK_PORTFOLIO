@@ -103,17 +103,44 @@ export function GenerativeEdgeCanvas() {
         ctx.fillText(glyphs[i % glyphs.length], px, py);
       }
 
-      if (!prefersReduced) {
+      if (!prefersReduced && !document.hidden) {
         rafId = requestAnimationFrame(draw);
       }
     };
 
-    rafId = requestAnimationFrame(draw);
+    const startLoop = () => {
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(draw);
+    };
+
+    const onVisibilityChange = () => {
+      if (document.hidden) {
+        cancelAnimationFrame(rafId);
+      } else {
+        // Reallocate canvas backing store to wipe any stale mobile GPU tile
+        resize();
+        startLoop();
+      }
+    };
+
+    const onPageShow = (e: PageTransitionEvent) => {
+      if (e.persisted) {
+        resize();
+        startLoop();
+      }
+    };
+
+    document.addEventListener('visibilitychange', onVisibilityChange);
+    window.addEventListener('pageshow', onPageShow);
+
+    startLoop();
 
     return () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener('resize', resize);
       window.removeEventListener('mousemove', onMove);
+      document.removeEventListener('visibilitychange', onVisibilityChange);
+      window.removeEventListener('pageshow', onPageShow);
     };
   }, []);
 

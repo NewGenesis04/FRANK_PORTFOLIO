@@ -176,12 +176,12 @@ export function ExperienceSection() {
                       {item.featuredInteractive && <AgentAnatomyDemo />}
 
                       {/* Footer row matching ileri.wtf's clean link + location rail */}
-                      <div className="mt-5 pt-4 border-t hairline flex flex-wrap items-center justify-between gap-3 text-[13px]">
+                      <div className="mt-5 pt-4 border-t hairline flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-3 text-[13px]">
                         <a
                           href={item.url}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1 text-ink underline underline-offset-4 decoration-ink/30 hover:text-amber hover:decoration-amber transition-colors"
+                          className="inline-flex w-fit items-center gap-1 text-ink underline underline-offset-4 decoration-ink/30 hover:text-amber hover:decoration-amber transition-colors"
                         >
                           {item.url.replace(/^https?:\/\/(www\.)?/, '')}
                           <ArrowUpRight className="h-3.5 w-3.5" />
