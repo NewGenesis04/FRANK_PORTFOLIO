@@ -63,7 +63,7 @@
       "role": "Lead AI Consultant · AI Engineer · Data & AI Solutions Architect",
       "period": "Jan 2024 — Jul 2026",
       "location": "Lagos, Nigeria",
-      "summary": "Progressed across four overlapping tracks—from Machine Learning Engineer to Solutions Architect and Lead AI Consultant—delivering cloud-native AI systems for enterprise, government, and startup clients.",
+      "summary": "Progressed across four overlapping tracks—Machine Learning Engineer, Data & AI Solutions Architect, AI Engineer, and Lead AI Consultant—delivering cloud-native AI systems for enterprise, government, and startup clients.",
       "highlights": [
         "Architected production AWS AI platforms across SageMaker, Bedrock, Lambda, Step Functions, API Gateway, and S3.",
         "Led stakeholder architecture sessions, authoring SOWs and Architecture Decision Records (ADRs) tied to measurable outcomes.",
@@ -78,7 +78,7 @@
       "role": "Lead Faculty — AI & ML Specialization",
       "period": "Feb 2025 — Mar 2026",
       "location": "TeSA Accelerator · Lagos",
-      "summary": "Led the AI Specialization under Qucoon's Technology Skills Accelerator (TeSA), designing a production-first curriculum across Data Science, ML, Generative AI, and Cloud AI on AWS and Azure.",
+      "summary": "Led the AI Specialization under Qucoon's Technology Skills Accelerator (TeSA), designing a production-first curriculum across Data Science, ML, Generative AI, and Cloud AI (AWS & Azure).",
       "highlights": [
         "Mentored cohorts through end-to-end capstones—from problem framing and modeling to cloud deployment and technical presentation.",
         "Built evaluation frameworks assessing technical depth, system design rigor, and engineering communication."
@@ -233,11 +233,11 @@
         "url": "https://medium.com/@frankfelixai/designing-a-serverless-gen-ai-quiz-application-with-aws-75134b3323da"
       },
       {
-        "title": "Storytelling AI — I'm 5, What are AI Agents?",
-        "publication": "LinkedIn Article",
-        "date": "Apr 2025",
-        "detail": "Clear mental model for agentic AI systems, inspired by African startups at GITEX Global.",
-        "url": "https://ng.linkedin.com/in/frankfelixai"
+        "title": "The Nigerian Data Ecosystem: Uprising of Heroes",
+        "publication": "Kaggle Notebook",
+        "date": "2022",
+        "detail": "Data storytelling notebook exploring Nigeria's growing data science and AI ecosystem.",
+        "url": "https://www.kaggle.com/code/franklycypher/the-nigerian-data-ecosystem-uprising-of-heroes"
       },
       {
         "title": "Go against the Norm: Felix Frank-Felix",

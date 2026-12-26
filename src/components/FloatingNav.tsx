@@ -10,7 +10,6 @@ import {
   Check,
   Download,
   ExternalLink,
-  Mail,
   X,
 } from 'lucide-react';
 import { buildLlmsMarkdown, profile } from '../data/profile';
@@ -210,21 +209,6 @@ export function FloatingNav() {
                 <span className="flex items-center gap-2">
                   <ExternalLink className="h-3.5 w-3.5" />
                   Inspect /llms.txt index
-                </span>
-              </a>
-
-              <div className="my-1 border-t hairline" />
-
-              <a
-                href={`mailto:${profile.identity.email}`}
-                className="flex items-center justify-between rounded-xl px-3.5 py-2 text-[13px] text-ink transition-colors hover:bg-ink/6"
-              >
-                <span className="flex items-center gap-2">
-                  <Mail className="h-4 w-4 text-amber" />
-                  Email {profile.identity.casualName}
-                </span>
-                <span className="font-mono-tech text-[11px] text-ink-dim">
-                  {profile.identity.email}
                 </span>
               </a>
             </div>

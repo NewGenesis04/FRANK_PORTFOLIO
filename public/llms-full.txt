@@ -27,13 +27,13 @@ Led R&D of a multi-agent, multilingual conversational AI system for digital bank
 - Designed autonomous agentic workflows with query routing, context management, and secure core-banking API integrations.
 
 ### Lead AI Consultant · AI Engineer · Data & AI Solutions Architect — Qucoon (Jan 2024 — Jul 2026 | Lagos, Nigeria)
-Progressed across four overlapping tracks—from Machine Learning Engineer to Solutions Architect and Lead AI Consultant—delivering cloud-native AI systems for enterprise, government, and startup clients.
+Progressed across four overlapping tracks—Machine Learning Engineer, Data & AI Solutions Architect, AI Engineer, and Lead AI Consultant—delivering cloud-native AI systems for enterprise, government, and startup clients.
 - Architected production AWS AI platforms across SageMaker, Bedrock, Lambda, Step Functions, API Gateway, and S3.
 - Led stakeholder architecture sessions, authoring SOWs and Architecture Decision Records (ADRs) tied to measurable outcomes.
 - Transformed research prototypes into scalable Generative & Agentic AI products with full observability.
 
 ### Lead Faculty — AI & ML Specialization — Univaciti (Feb 2025 — Mar 2026 | TeSA Accelerator · Lagos)
-Led the AI Specialization under Qucoon's Technology Skills Accelerator (TeSA), designing a production-first curriculum across Data Science, ML, Generative AI, and Cloud AI on AWS and Azure.
+Led the AI Specialization under Qucoon's Technology Skills Accelerator (TeSA), designing a production-first curriculum across Data Science, ML, Generative AI, and Cloud AI (AWS & Azure).
 - Mentored cohorts through end-to-end capstones—from problem framing and modeling to cloud deployment and technical presentation.
 - Built evaluation frameworks assessing technical depth, system design rigor, and engineering communication.
 
@@ -77,6 +77,6 @@ Helped grow campus and national AI communities across Nigeria—mentoring emergi
 - **DataFestAfrica · Lagos (Oct 2023):** "From Students to Leaders: Leveraging Campus Communities for Growth in Data Science" — Co-presented session on building resilient campus-to-industry AI pipelines. (https://sessionize.com/frank-felix-felix)
 - **Global AI Student Conference (Dec 2022):** "Data Science and AI in Africa: The Impact of Communities" — Keynote talk on community-driven AI growth across Africa. (https://globalai.community/videos/global-ai-student-conference-2022/data-science-and-ai-in-africa-the-impact-of-communities)
 - **Medium · 3-Part Series (Apr 2025):** "Designing a Serverless Gen AI Quiz Application with AWS" — Architecture, AWS Bedrock integration, and serverless AWS Lambda deployment. (https://medium.com/@frankfelixai/designing-a-serverless-gen-ai-quiz-application-with-aws-75134b3323da)
-- **LinkedIn Article (Apr 2025):** "Storytelling AI — I'm 5, What are AI Agents?" — Clear mental model for agentic AI systems, inspired by African startups at GITEX Global. (https://ng.linkedin.com/in/frankfelixai)
+- **Kaggle Notebook (2022):** "The Nigerian Data Ecosystem: Uprising of Heroes" — Data storytelling notebook exploring Nigeria's growing data science and AI ecosystem. (https://www.kaggle.com/code/franklycypher/the-nigerian-data-ecosystem-uprising-of-heroes)
 - **YouTube · Learn With Me Series (Interview):** "Go against the Norm: Felix Frank-Felix" — Conversation on his path from UNIBEN into ML engineering and cloud architecture. (https://youtu.be/s1sa011SWJQ?si=snW7GCOeQpiLXRlf)
 - **Hashnode Publication (Archive):** "Beyond ML Yet Within" — Technical essays on analytics, machine learning, and engineering craft. (https://franklycypher.hashnode.dev)

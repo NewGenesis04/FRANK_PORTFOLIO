@@ -2,7 +2,7 @@ import { ArrowUpRight, GraduationCap } from 'lucide-react';
 import { profile } from '../data/profile';
 
 /**
- * Clean architectural credential ledger for 9x Cloud Certifications (5x AWS · 4x Azure),
+ * Clean architectural credential ledger for 10x Cloud Certifications (5x AWS · 4x Azure · 1x Google Cloud),
  * plus dedicated Education and Recognition cards — zero cluttered badge wall.
  */
 export function CredentialsSection() {
@@ -31,11 +31,11 @@ export function CredentialsSection() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {/* AWS Column */}
         <div className="rounded-2xl border border-ink/10 bg-surface/80 p-6 sm:p-7 transition-all duration-300 hover:-translate-y-0.5 hover:border-amber/35 hover:shadow-[0_18px_44px_var(--theme-shadow)]">
-          <div className="flex items-baseline justify-between pb-4 border-b hairline">
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 pb-4 border-b hairline">
             <h3 className="font-display-condensed text-[24px] text-ink">
               Amazon Web Services
             </h3>
-            <span className="font-mono-tech text-[13px] text-amber">5x Certified</span>
+            <span className="font-mono-tech text-[13px] text-amber whitespace-nowrap shrink-0">5x Certified</span>
           </div>
 
           <ul className="mt-3 divide-y divide-ink/8">
@@ -51,12 +51,12 @@ export function CredentialsSection() {
                     aria-disabled={!hasUrl}
                     className="group -mx-2.5 px-2.5 py-3.5 rounded-lg flex items-baseline justify-between gap-4 transition-colors duration-200 hover:bg-ink/[0.04] focus-visible:outline-2 focus-visible:outline-amber"
                   >
-                    <span className="text-[14.5px] leading-snug text-ink/90 inline-flex items-center gap-1.5 transition-colors group-hover:text-amber">
-                      <span>{cert.name}</span>
-                      <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-ink-subtle opacity-60 transition-all duration-200 group-hover:opacity-100 group-hover:text-amber group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <span className="text-[14.5px] leading-snug text-ink/90 transition-colors group-hover:text-amber">
+                      {cert.name}
                     </span>
-                    <span className="shrink-0 font-mono-tech text-[11.5px] text-ink-muted">
-                      {cert.tier}
+                    <span className="shrink-0 inline-flex items-center gap-1 font-mono-tech text-[11.5px] text-ink-muted transition-colors group-hover:text-amber">
+                      <span>{cert.tier}</span>
+                      <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-ink-subtle opacity-60 transition-all duration-200 group-hover:opacity-100 group-hover:text-amber group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
                   </a>
                 </li>
@@ -67,11 +67,11 @@ export function CredentialsSection() {
 
         {/* Azure + Google Cloud Column (5 items matching AWS's 5 items) */}
         <div className="rounded-2xl border border-ink/10 bg-surface/80 p-6 sm:p-7 transition-all duration-300 hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-[0_18px_44px_var(--theme-shadow)]">
-          <div className="flex items-baseline justify-between pb-4 border-b hairline">
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 pb-4 border-b hairline">
             <h3 className="font-display-condensed text-[24px] text-ink">
               Azure &amp; Google Cloud
             </h3>
-            <span className="font-mono-tech text-[13px] text-amber">4x Azure · 1x GCP</span>
+            <span className="font-mono-tech text-[13px] text-amber whitespace-nowrap shrink-0">4x Azure · 1x GCP</span>
           </div>
 
           <ul className="mt-3 divide-y divide-ink/8">
@@ -87,12 +87,12 @@ export function CredentialsSection() {
                     aria-disabled={!hasUrl}
                     className="group -mx-2.5 px-2.5 py-3.5 rounded-lg flex items-baseline justify-between gap-4 transition-colors duration-200 hover:bg-ink/[0.04] focus-visible:outline-2 focus-visible:outline-amber"
                   >
-                    <span className="text-[14.5px] leading-snug text-ink/90 inline-flex items-center gap-1.5 transition-colors group-hover:text-amber">
-                      <span>{cert.name}</span>
-                      <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-ink-subtle opacity-60 transition-all duration-200 group-hover:opacity-100 group-hover:text-amber group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <span className="text-[14.5px] leading-snug text-ink/90 transition-colors group-hover:text-amber">
+                      {cert.name}
                     </span>
-                    <span className="shrink-0 font-mono-tech text-[11.5px] text-ink-muted">
-                      {cert.tier}
+                    <span className="shrink-0 inline-flex items-center gap-1 font-mono-tech text-[11.5px] text-ink-muted transition-colors group-hover:text-amber">
+                      <span>{cert.tier}</span>
+                      <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-ink-subtle opacity-60 transition-all duration-200 group-hover:opacity-100 group-hover:text-amber group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
                   </a>
                 </li>

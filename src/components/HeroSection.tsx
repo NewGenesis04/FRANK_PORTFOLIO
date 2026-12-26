@@ -72,8 +72,8 @@ export function HeroSection() {
 
             <p className="mt-4 sm:mt-6 max-w-[540px] text-[15.5px] sm:text-[18px] leading-[1.6] text-ink-body">
               Creative stuck in an AI engineer&apos;s clothing. I design multi-agent
-              systems, low-latency RAG pipelines, and cloud-native ML infrastructure,
-              and teach others how to ship them.
+              systems, low-latency RAG pipelines, and cloud-native ML infrastructure.
+              I also teach others how to ship them.
             </p>
 
             <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3">
